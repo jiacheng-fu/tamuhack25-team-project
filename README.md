@@ -1,16 +1,22 @@
-# Project Horizon — TAMUhack 2025 Pivot
+# TAMUhack 2025 — Team Project Archive
 
-A 24-hour hackathon build with an unusual origin: mid-event, our team had to pivot, so we rebuilt the concept on top of **Project Horizon** — my ongoing narrative exploration game in Unity — reshaping its core systems into new gameplay under the deadline.
+A snapshot of my team's TAMUhack 2025 (Texas A&M) submission. Mid-event we had to pivot, so we rebuilt the concept on top of **[Project Horizon](https://github.com/LALALOLO123/project-horizon)** — my ongoing Unity narrative game — reshaping its systems into new gameplay under the 24-hour deadline.
 
-## What's here
+Original team repository: [jacobng9/tamuhack25](https://github.com/jacobng9/tamuhack25)
 
-- **Root `*.cs` scripts** — my Unity gameplay systems, carried over from Project Horizon and modified during the pivot: the dialogue system (`DialogueManager`, `DialogueTrigger`), third-person character movement, heart/health system, and main menu
-- **`chopped-chin-dashboard/`** — a companion React + TypeScript dashboard with an Express backend, built by my teammates during the event ("Chopped Chin" was the build's working title at the hackathon)
+## What's in here
 
-## Team
+| Path | What it is | Author |
+| --- | --- | --- |
+| Root `*.cs` | Unity gameplay systems carried over from Project Horizon and modified during the pivot — dialogue engine, third-person movement, life system, NPC behavior, scene triggers | me |
+| `chopped-chin-dashboard/` | React + TypeScript dashboard with an Express backend ("Chopped Chin" was the build's working title) | teammates |
+| `stock-brainrot-ML-model/` | Exploratory Jupyter notebook — stock-price regression with scikit-learn Gaussian Processes over Kaggle OHLC data | teammates |
 
-Built at TAMUhack 2025 (Texas A&M). Teammates built the dashboard and integration; I built the Unity gameplay.
+## My contribution
+
+The Unity gameplay layer. Those same systems, in their standalone home with full documentation, live in
+**[project-horizon](https://github.com/LALALOLO123/project-horizon)**.
 
 ---
 
-*Project Horizon itself (Aug 2023 – present) is my solo, long-running Unity project; these scripts are the closest public snapshot of its systems until the full project is published.*
+*Archived as-is for provenance — this is what the repo looked like at the end of the hackathon, not a maintained project.*
