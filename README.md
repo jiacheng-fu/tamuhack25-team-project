@@ -1,6 +1,6 @@
 # TAMUhack 2025 — Team Project Archive
 
-A snapshot of my team's TAMUhack 2025 (Texas A&M) submission. Mid-event we had to pivot, so we rebuilt the concept on top of **[Project Horizon](https://github.com/LALALOLO123/project-horizon)** — my ongoing Unity narrative game — reshaping its systems into new gameplay under the 24-hour deadline.
+A snapshot of my team's TAMUhack 2025 (Texas A&M) submission. Mid-event we had to pivot, so we rebuilt the concept on top of **[Project Horizon](https://github.com/jiacheng-fu/project-horizon)** — my ongoing Unity narrative game — reshaping its systems into new gameplay under the 24-hour deadline.
 
 Original team repository: [jacobng9/tamuhack25](https://github.com/jacobng9/tamuhack25)
 
@@ -15,7 +15,7 @@ Original team repository: [jacobng9/tamuhack25](https://github.com/jacobng9/tamu
 ## My contribution
 
 The Unity gameplay layer. Those same systems, in their standalone home with full documentation, live in
-**[project-horizon](https://github.com/LALALOLO123/project-horizon)**.
+**[project-horizon](https://github.com/jiacheng-fu/project-horizon)**.
 
 ---
 
